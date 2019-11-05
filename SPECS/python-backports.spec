@@ -55,9 +55,9 @@ install -pm 644 %{SOURCE0} %{buildroot}%{python_sitearch}/backports/__init__.py
 
 
 %changelog
-* Wed Apr 03 2019 Tomas Orsava <torsava@redhat.com> - 1.0-15
-- Bumping due to problems with modular RPM upgrade path (#1695587)
-- Related: rhbz#1693974
+* Thu Apr 25 2019 Tomas Orsava <torsava@redhat.com> - 1.0-15
+- Bumping due to problems with modular RPM upgrade path
+- Resolves: rhbz#1695587
 
 * Mon Jul 16 2018 Lumír Balhar <lbalhar@redhat.com> - 1.0-14
 - First version for python27 module
