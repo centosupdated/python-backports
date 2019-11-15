@@ -39,18 +39,18 @@ Summary: %summary
 
 
 %install
-mkdir -pm 755 %{buildroot}%{python_sitelib}/backports
-install -pm 644 %{SOURCE0} %{buildroot}%{python_sitelib}/backports/__init__.py
-%if "%{python_sitelib}" != "%{python_sitearch}"
-mkdir -pm 755 %{buildroot}%{python_sitearch}/backports
-install -pm 644 %{SOURCE0} %{buildroot}%{python_sitearch}/backports/__init__.py
+mkdir -pm 755 %{buildroot}%{python2_sitelib}/backports
+install -pm 644 %{SOURCE0} %{buildroot}%{python2_sitelib}/backports/__init__.py
+%if "%{python2_sitelib}" != "%{python2_sitearch}"
+mkdir -pm 755 %{buildroot}%{python2_sitearch}/backports
+install -pm 644 %{SOURCE0} %{buildroot}%{python2_sitearch}/backports/__init__.py
 %endif
 
  
 %files -n python2-backports
-%{python_sitelib}/backports
-%if "%{python_sitelib}" != "%{python_sitearch}"
-%{python_sitearch}/backports
+%{python2_sitelib}/backports
+%if "%{python2_sitelib}" != "%{python2_sitearch}"
+%{python2_sitearch}/backports
 %endif
 
 
